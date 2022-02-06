@@ -1,1 +1,1 @@
-Welcome to the ARGo wiki!
+# Table of contents
